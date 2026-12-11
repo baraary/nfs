@@ -1,0 +1,6 @@
+{
+  "name": "Nafas Wellness",
+  "description": "A serene glassmorphic daily Pilates & wellness challenge companion designed for iPhone and web, featuring customizable duotone challenge tiles and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
